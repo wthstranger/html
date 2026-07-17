@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Online Exam</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f4f7f6;
+        }
+        .container {
+            background-color: #fff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #00A8B5;
+            border-bottom: 2px solid #00A8B5;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #444;
+            margin-top: 25px;
+        }
+        .deletion-box {
+            background-color: #fff5f5;
+            border-left: 5px solid #fc8181;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        .btn-delete {
+            display: inline-block;
+            background-color: #e53e3e;
+            color: white;
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+        .btn-delete:hover {
+            background-color: #c53030;
+        }
+        .footer {
+            margin-top: 30px;
+            font-size: 0.9em;
+            color: #777;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Privacy Policy</h1>
+        <p><strong>Last Updated: [Insert Date]</strong></p>
+
+        <p>Online Exam ("we", "our", or "us") is committed to protecting your privacy. This policy explains our data practices regarding the Online Exam mobile application.</p>
+
+        <h2>1. Information We Collect</h2>
+        <ul>
+            <li><strong>Account Data:</strong> Name and email address via Firebase Authentication.</li>
+            <li><strong>App Progress:</strong> Quiz scores, points, and created quizzes stored in Firestore.</li>
+        </ul>
+
+        <h2>2. Data Usage</h2>
+        <p>Your data is used solely to manage your account, display leaderboards, and allow you to access your created/solved quizzes across devices.</p>
+
+        <!-- DATA DELETION SECTION (Required for Google Play) -->
+        <div class="deletion-box">
+            <h2>3. Data Deletion & Account Closure</h2>
+            <p>We respect your right to control your data. You can request the permanent deletion of your account and all associated data (including scores, quizzes, and profile information) at any time.</p>
+            <p><strong>What will be deleted:</strong></p>
+            <ul>
+                <li>Your authentication profile (Email/Password).</li>
+                <li>Your Firestore user document (Points, Name, Stats).</li>
+                <li>All quizzes created by you.</li>
+            </ul>
+            <p>To initiate a deletion request, please click the button below or email us with the subject "Account Deletion Request".</p>
+            
+            <a href="mailto:[Your-strangertech2025@gmail.com?subject=Account Deletion Request&body=Please delete my Online Exam account associated with this email address. I understand this action is permanent." class="btn-delete">Request Account Deletion</a>
+        </div>
+
+        <h2>4. Third-Party Services</h2>
+        <p>We use <strong>Google Firebase</strong> for authentication and database services. Their privacy practices can be found on the Google Privacy site.</p>
+
+        <h2>5. Contact Us</h2>
+        <p>For any privacy-related questions, please contact us at:</p>
+        <p>Email: <strong>[Your-strangertech2025@gmail.com]</strong></p>
+    </div>
+
+    <div class="footer">
+        &copy; 2024 Online Exam. All rights reserved.
+    </div>
+</body>
+</html>

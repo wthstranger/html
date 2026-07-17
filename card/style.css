@@ -1,0 +1,35 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.outer{
+    height: 400px;
+    width: 300px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    box-shadow: 5px 2px 15px black;
+
+}
+.inner_pic{
+    width: 300px;
+    height: 200px;
+}
+.inner_pic2{
+    width: 300px;
+    height: 200px;
+    border-radius: 10px;
+    background-color: aqua;
+    background-image: url("IMG_20230708_184144.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    transition: transform 0.2s;
+    overflow: hidden;
+}
+.inner_pic:hover{
+    -webkit-transform: scale(1.1);
+    transform: scale(1.1);
+    
+
+
+}
